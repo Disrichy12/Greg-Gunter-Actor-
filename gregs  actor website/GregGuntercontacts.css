@@ -1,0 +1,149 @@
+
+.topmain{background-color:  grey;}
+.bodymain{background-color: black;}
+body{background-color: black;}
+
+h1{color: white;}
+h3{color: white;}
+p3{color: white;}
+
+.topicons{float: left;}
+
+
+
+
+
+
+
+nav {
+  background-color: purple; /* Blue color */
+  text-align: center; /* Center the text */
+  padding: 1em; /* Add some padding */
+}
+
+nav ul {
+  list-style: none; /* Remove bullet points */
+  margin: 0; /* Remove margins */
+  padding: 0; /* Remove padding */
+}
+
+nav li {
+  display: inline-block; /* Display list items horizontally */
+  margin-right: 20px; /* Add some space between items */
+}
+
+nav a {
+  color: #fff; /* White text color */
+  text-decoration: none; /* Remove underline */
+}
+
+nav a:hover {
+  color: #ddd; /* Light gray on hover */
+}
+
+.navbar{position: sticky;
+top: 0;
+}
+
+
+.toptabs{margin-right: 40px;}
+
+
+stuff
+
+.contact-us-container {
+  width: 50%;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-us-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-us-container label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.contact-us-container input[type="text"], .contact-us-container input[type="email"] {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.contact-us-container textarea {
+  width: 100%;
+  height: 100px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.contact-us-container input[type="submit"] {
+  width: 100%;
+  height: 40px;
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-us-container input[type="submit"]:hover {
+  background-color: #3e8e41;
+}
+
+
+.headtitle{float: left;}
+.headtitle{margin-top: 40px;}	
+.toptabs{margin-right: 40px;}
+
+
+stuff
+
+Holy fuck
+
+* {margin: 0;
+padding: 0;}
+
+html, body{height: 100%;}
+
+#container1{min-height: 100%}
+
+#themainc{overflow: auto;
+padding-bottom: 100px;}
+
+
+.thefooter{
+background-color: purple;
+position: relative:
+height: 100px;
+margin-top: -100px
+clear: both;
+
+}
+
+.bottomgoogletab{float: top;}
+
+
+
+
+.toptitle2{margin-bottom: 40px;}
+
+.emailfont{color: white;}
+.bottomfont{color: white;}
+.thegoog{color: white;}
+
+
+.contactus{color: white;}
+.name{color: white;}
+.messages{color: white;}
+.email{color: white;}
